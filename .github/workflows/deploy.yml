@@ -58,7 +58,7 @@ jobs:
         find content -name '*.md' | while read -r f; do
           grep -q '^title:' "$f" || { echo "缺 title：$f"; exit 1; }
           grep -q '^date:' "$f" || { echo "缺 date：$f"; exit 1; }
-  done
+
 
   deploy:
     needs: test
